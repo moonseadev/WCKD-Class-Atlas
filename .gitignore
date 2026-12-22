@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+.env*
+*.zip
+*.bundle
+*.bak
+*.json
+Editor.html
+preview*.html
